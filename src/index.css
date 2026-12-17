@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:light;--bg:#eef1f7;--card:#fff;--ink:#14213d;--mute:#55607a;--accent:#2f4fd0;--line:#d5dbe8;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1628;--card:#18213a;--ink:#e8ecf8;--mute:#9aa6c4;--accent:#8ea2ff;--line:#2b3658}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1628;--card:#18213a;--ink:#e8ecf8;--mute:#9aa6c4;--accent:#8ea2ff;--line:#2b3658}
+html{scroll-behavior:smooth}body{@apply bg-bg text-ink}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+h2{@apply text-3xl font-extrabold mb-5}
+input,select{@apply bg-card border border-line rounded-md px-3 py-2 min-w-0}
