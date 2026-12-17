@@ -3,7 +3,7 @@ export const profile = {
   name: 'Sowjanya Tadimarri', role: 'Full-stack developer',
   about: 'I build web apps with React and Node.js, and practise data structures and algorithms.',
   github: '', // your GitHub souj05
-  email: 'tadimarri.sowjanya@gmail.com'
+  email: 
 }
 export const projects = [
   {name:'Task board', text:'Drag-and-drop planner with saved boards.', stack:'React, Tailwind', link:''},
